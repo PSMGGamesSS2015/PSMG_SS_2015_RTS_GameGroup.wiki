@@ -1,3 +1,3 @@
-# AUfgabenverteilung
+# Aufgabenverteilung
 
 # Projektplan
