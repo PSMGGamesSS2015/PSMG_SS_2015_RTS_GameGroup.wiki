@@ -2,7 +2,31 @@
 
 Der Spieler befehligt eine Horde verschiedener Monstertypen, die sich in einer unterirdischen Höhlenwelt befinden und sich gegen ihre Umgebung und andere Kreaturen zur Wehr setzen müssen. Die Monster sind vor allem in der Masse effektiv, alleine aber unbeholfen und einfältig – ein jedes kann nur eine einzelne Aufgabe erledigen.
 
-Das Repertoire gegnerischer Einheiten umfasst andere Ungeheuer und Helden, die sich durch die Spielwelt bewegen und jeweils bestimmte Eigenschaften und Verhaltens-muster haben.
+Das Repertoire gegnerischer Einheiten umfasst andere Ungeheuer und Helden, die sich durch die Spielwelt bewegen und jeweils bestimmte Eigenschaften und Verhaltensmuster haben.
+
+## Berufe
+
+Der **Arbeitslose** läuft so lange in eine Richtung, bis er auf ein Hindernis trifft. Dann dreht er um.
+
+Der **Piekser** kann Gegner mit einem Speer angreifen, gemeinsam mit einem Beschützer einen Kampftrupp bilden und Blasen zerplatzen.
+
+Der **Feigling** trägt einen großen Schild. Er bleibt stehen, wenn er ausgebildet wird, wehrt gegnerische Angriffe ab und kann Licht- und Energiestrahlen reflektieren.
+
+Der **Plagegeist** ist ein Fernkämpfer mit einer Steinschleuder. Auch er bleibt stehen, wenn er ausgebildet wird. Er verschießt Projektile auf einer gekrümmten Flugbahn, die auch eigene Einheiten treffen können.
+
+Der **Leiterträger** legt Leitern an Vorsprünge an oder überbrückt damit Abgründe. Sobald eine Leiter angelegt ist, verliert er seinen Beruf wieder.
+
+Der **Sprengmeister** zündet nach einer bestimmten Zeit eine Bombe und kann damit Materialien zersprengen. Er verliert dann seinen Beruf wieder.
+
+Der **Feuerteufel** hat eine Fackel, mit welcher er Licht in dunkle Räume bringt, Eis schmilzt und Brennbares anzündet.
+
+Der **Pfuscher** ist ein Mechaniker, der Schalter betätigen, Maschinen bedienen und Strom aus- und anschalten kann.
+
+Der **Minnesänger** kann Glas und Eis zersingen und Gegner betören. Auch er bleibt stehen, wenn er ausgebildet wird.
+
+Der **Schwarzenegger** kann Gegenstände tragen, Steinblöcke als Plattform für andere Kobolde in die Luft halten und Kobolde werfen, wenn er an einer Wurfstelle steht.
+
+Bisher sind folgende Berufe angedacht.
 
 # Handlungsverlauf
 
