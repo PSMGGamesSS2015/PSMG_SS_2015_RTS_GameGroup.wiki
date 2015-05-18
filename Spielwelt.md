@@ -6,6 +6,8 @@ Das Repertoire gegnerischer Einheiten umfasst andere Ungeheuer und Helden, die s
 
 ## Berufe
 
+Bisher sind folgende Berufe für die Kobolde angedacht.
+
 Der **Arbeitslose** läuft so lange in eine Richtung, bis er auf ein Hindernis trifft. Dann dreht er um.
 
 Der **Piekser** kann Gegner mit einem Speer angreifen, gemeinsam mit einem Beschützer einen Kampftrupp bilden und Blasen zerplatzen.
@@ -26,7 +28,8 @@ Der **Minnesänger** kann Glas und Eis zersingen und Gegner betören. Auch er bl
 
 Der **Schwarzenegger** kann Gegenstände tragen, Steinblöcke als Plattform für andere Kobolde in die Luft halten und Kobolde werfen, wenn er an einer Wurfstelle steht.
 
-Bisher sind folgende Berufe angedacht.
+Weitere Ideen:
+- Kleckser: ein Maler, der etwa Türen in ein Level malen oder andere Kobolde in bestimmten Farben einfärben kann
 
 # Handlungsverlauf
 
