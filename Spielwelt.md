@@ -31,6 +31,12 @@ Der **Schwarzenegger** kann Gegenstände tragen, Steinblöcke als Plattform für
 Weitere Ideen:
 - Kleckser: ein Maler, der etwa Türen in ein Level malen oder andere Kobolde in bestimmten Farben einfärben kann
 
+## Gegnertypen
+
+Bislang sind folgende Gegnertypen angedacht:
+
+Der **Troll** steht an einer festgelegten Stelle in einem Level. Gelangt ein Kobold in sein Sichtfeld, dann startet ein Timer und der Troll schwingt einen Hammer, wenn der Timer abgelaufen ist. Alle getroffenen Kobolde gelten als besiegt. Ein Piekser kann den Troll besiegen, jedoch benötigt er dafür mehrere Stiche. Ein einzelner Stich macht den Troll wütend. In diesem Zustand schlägt er sofort zu, wenn ein Kobold sein Sichtfeld betritt.
+
 # Handlungsverlauf
 
 -
