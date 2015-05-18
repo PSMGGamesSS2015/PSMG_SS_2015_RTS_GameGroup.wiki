@@ -28,8 +28,8 @@ Der **Minnesänger** kann Glas und Eis zersingen und Gegner betören. Auch er bl
 
 Der **Schwarzenegger** kann Gegenstände tragen, Steinblöcke als Plattform für andere Kobolde in die Luft halten und Kobolde werfen, wenn er an einer Wurfstelle steht.
 
-Weitere Ideen:
-- Kleckser: ein Maler, der etwa Türen in ein Level malen oder andere Kobolde in bestimmten Farben einfärben kann
+Weitere, aber noch nicht fest eingeplante Ideen:
+- **Kleckser**: ein Maler, der etwa Türen in ein Level malen oder andere Kobolde in bestimmten Farben einfärben kann
 
 ## Gegnertypen
 
