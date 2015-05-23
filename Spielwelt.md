@@ -14,8 +14,6 @@ Der **Piekser** kann Gegner mit einem Speer angreifen, gemeinsam mit einem Besch
 
 Der **Feigling** trägt einen großen Schild. Er bleibt stehen, wenn er ausgebildet wird, wehrt gegnerische Angriffe ab und kann Licht- und Energiestrahlen reflektieren.
 
-Der **Plagegeist** ist ein Fernkämpfer mit einer Steinschleuder. Auch er bleibt stehen, wenn er ausgebildet wird. Er verschießt Projektile auf einer gekrümmten Flugbahn, die auch eigene Einheiten treffen können.
-
 Der **Leiterträger** legt Leitern an Vorsprünge an oder überbrückt damit Abgründe. Sobald eine Leiter angelegt ist, verliert er seinen Beruf wieder.
 
 Der **Sprengmeister** zündet nach einer bestimmten Zeit eine Bombe und kann damit Materialien zersprengen. Er verliert dann seinen Beruf wieder.
@@ -24,12 +22,12 @@ Der **Feuerteufel** hat eine Fackel, mit welcher er Licht in dunkle Räume bring
 
 Der **Pfuscher** ist ein Mechaniker, der Schalter betätigen, Maschinen bedienen und Strom aus- und anschalten kann.
 
-Der **Minnesänger** kann Glas und Eis zersingen und Gegner betören. Auch er bleibt stehen, wenn er ausgebildet wird.
-
 Der **Schwarzenegger** kann Gegenstände tragen, Steinblöcke als Plattform für andere Kobolde in die Luft halten und Kobolde werfen, wenn er an einer Wurfstelle steht.
 
-Weitere, aber noch nicht fest eingeplante Ideen:
-- **Kleckser**: ein Maler, der etwa Türen in ein Level malen oder andere Kobolde in bestimmten Farben einfärben kann
+Weitere, noch nicht fest eingeplante oder aussortierte Ideen:
+- Der **Kleckser** ist ein Maler, der etwa Türen in ein Level malen oder andere Kobolde in bestimmten Farben einfärben kann.
+- Der **Plagegeist** ist ein Fernkämpfer mit einer Steinschleuder. Auch er bleibt stehen, wenn er ausgebildet wird. Er verschießt Projektile auf einer gekrümmten Flugbahn, die auch eigene Einheiten treffen können.
+- Der **Minnesänger** kann Glas und Eis zersingen und Gegner betören. Auch er bleibt stehen, wenn er ausgebildet wird.
 
 ## Gegnertypen
 
