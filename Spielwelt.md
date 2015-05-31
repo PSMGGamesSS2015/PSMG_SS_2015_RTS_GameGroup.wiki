@@ -45,6 +45,8 @@ Der **Explosive** ist ein Chemiker, der nach der Attacke einen Countdown laufen 
 
 Der **Priester** kann feindliche Imps beschwören, diese kommen aus einem Portal hinter ihm. Er besitzt keine Verteidigung, sollte jedoch so schnell wie möglich getötet werden, da ansonsten immer mehr feindliche Imps spawnen.
 
+Der **Werwolf** ist ein Gegner der zuerst ein normaler Schwertkämpfer der genauso zuschlägt wie der Troll. Nach genug erhaltenem Schaden verwandelt sich dieser jedoch in einen Werwolf und greift mit beiden Händen wesentlich schneller an und kann auch Schild-Imps nach 2-3 Schlägen töten.
+
 Der **König** (Endboss) ist mit Schild und Schwert ausgerüstet und kann die Imps durch einen Schildschlag nach hinten werfen, ähnlich dem Drachen. Zudem verbindet er die Angriffsvariante des Trolls und kann die Imps vor ihm töten.
 
 # Handlungsverlauf
