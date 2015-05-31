@@ -53,4 +53,4 @@ Der **König** (Endboss) ist mit Schild und Schwert ausgerüstet und kann die Im
 
 # Spielwelt
 
-Es handelt sich um eine unterirdische Höhlenwelt, die Ideen aus der mittelalterlichen Fantasiewelt aufgreift und überzeichnet
+Es handelt sich um eine unterirdische Höhlenwelt, die Ideen aus der mittelalterlichen Fantasiewelt aufgreift und überzeichnet. So sind Level vorhanden die im normalem Untergrund ablaufen, als auch Level die sich in unterirdischen Burgen abspielen oder aber auch in der "Hölle".
