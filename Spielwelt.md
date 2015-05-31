@@ -35,17 +35,17 @@ Bislang sind folgende Gegnertypen angedacht:
 
 Der **Troll** steht an einer festgelegten Stelle in einem Level. Gelangt ein Kobold in sein Sichtfeld, dann startet ein Timer und der Troll schwingt einen Hammer, wenn der Timer abgelaufen ist. Alle getroffenen Kobolde gelten als besiegt. Ein Piekser kann den Troll besiegen, jedoch benötigt er dafür mehrere Stiche.
 
-Der **Ritter**  ist ein schwerer Gegner der sich mit einem Schild verteidigt. Er schlägt nicht zu, sondern dient mehr als Blockade und kann nur geschlagen werden, wenn er sein Schild hochhebt, um die Position der Gegner zu überprüfen. Er kann durch normal und richtig zeitlich angepasste Attacken besiegt werden.
+Der **Ritter**  ist ein schwerer Gegner der sich mit einem Schild verteidigt. Er schlägt nicht zu, sondern dient mehr als Blockade und kann nur geschlagen werden, wenn er sein Schild hochhebt (bzw. wenn das Schild von einer Bombe zerstört wird), um die Position der Gegner zu überprüfen. Er kann durch normal und richtig zeitlich angepasste Attacken besiegt werden.
 
 Der **Drache** ist ein leicht über dem Boden schwebender Gegner, der durch Schläge mit seinen Flügeln alle Imps vor ihm nach hinten wirft. Durch sein Hoch- und Runterschweben kann er nur bei "Tiefstflug" angegriffen werden, auch hier ist wieder Timing gefragt.
 
-Der **Wurm** ist ein Gegner der ähnlich "Jabba The Hood" aussehen soll und die Imps vor ihm verschlingt und diese nach einer gewissen Zeit wieder auspuckt, damit diese weiter kämpfen können. Er kann ganz normal durch Bodenangriffe besiegt werden und kann nicht direkt angreifen.
+Der **Wurm** ist ein Gegner der ähnlich "Jabba The Hood" aussehen soll und die Imps vor ihm verschlingt und diese nach einer gewissen Zeit wieder auspuckt, damit diese weiter kämpfen können. Er kann ganz normal durch Bodenangriffe besiegt werden und kann nicht direkt angreifen. (EVTL.: Mit Bombenleger von innen heraus zerstörbar, Spezial-Level)
 
 Der **Explosive** ist ein Chemiker, der nach der Attacke einen Countdown laufen lässt und nach Ablauf alles explodieren lässt, Ziel ist es hinter einem Schild-Imp so viele Attack-Imps wie möglich zu sammeln und den Gegner runter zu "bursten".
 
-Der **Priester** kann feindliche Imps beschwören, diese kommen aus einem Portal hinter ihm. Er besitzt keine Verteidigung, sollte jedoch so schnell wie möglich getötet werden, da ansonsten immer mehr feindliche Imps spawnen.
+Der **Hexenmeister** kann feindliche Imps beschwören, diese kommen aus einem Portal hinter ihm. Er besitzt keine Verteidigung, sollte jedoch so schnell wie möglich getötet werden, da ansonsten immer mehr feindliche Imps spawnen.
 
-Der **Werwolf** ist ein Gegner der zuerst ein normaler Schwertkämpfer der genauso zuschlägt wie der Troll. Nach genug erhaltenem Schaden verwandelt sich dieser jedoch in einen Werwolf und greift mit beiden Händen wesentlich schneller an und kann auch Schild-Imps nach 2-3 Schlägen töten.
+Der **Werwolf** ist ein Gegner der zuerst ein normaler Schwertkämpfer ist, der genauso zuschlägt wie der Troll. Nach genug erhaltenem Schaden verwandelt sich dieser jedoch in einen Werwolf und greift mit beiden Händen wesentlich schneller an und kann auch Schild-Imps nach 2-3 Schlägen töten.
 
 Der **König** (Endboss) ist mit Schild und Schwert ausgerüstet und kann die Imps durch einen Schildschlag nach hinten werfen, ähnlich dem Drachen. Zudem verbindet er die Angriffsvariante des Trolls und kann die Imps vor ihm töten.
 
