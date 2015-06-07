@@ -11,3 +11,7 @@ Auf dieser Seite finden sich Verweise auf Tutorials, Blogeinträge und weitere Q
 # Spiellogik
 
 [Unity - Tutorials](http://unity3d.com/learn/tutorials/modules): in den Projekten _Spaceshooter_ und _2D-Roguelike_ sind brauchbare Skripte für **Game Controller** aufgezeigt, die die Spiellogik verwalten. Auch finden sich Beispiele für die Verwaltung einzelner Levels im Code, wenn auch nicht 100% auf unser Projekt passend.
+
+# Persistente Datenspeicherung
+
+[Tutorial zum Speichern und Laden von Spielständen](http://gamedevelopment.tutsplus.com/tutorials/how-to-save-and-load-your-players-progress-in-unity--cms-20934): eine kurze Einführung in die grundsätzliche Vorgehensweise beim Speichern von Daten mit Unity.
