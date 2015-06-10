@@ -35,19 +35,19 @@ Bislang sind folgende Gegnertypen angedacht:
 
 Der **Troll** steht an einer festgelegten Stelle in einem Level. Gelangt ein Kobold in sein Sichtfeld, dann startet ein Timer und der Troll schwingt einen Hammer, wenn der Timer abgelaufen ist. Alle getroffenen Kobolde gelten als besiegt. Ein Piekser kann den Troll besiegen, jedoch benötigt er dafür mehrere Stiche.
 
-Der **Ritter**  ist ein schwerer Gegner der sich mit einem Schild verteidigt. Er schlägt nicht zu, sondern dient mehr als Blockade und kann nur geschlagen werden, wenn er sein Schild hochhebt (bzw. wenn das Schild von einer Bombe zerstört wird), um die Position der Gegner zu überprüfen. Er kann durch normal und richtig zeitlich angepasste Attacken besiegt werden.
+Der **Ritter** verteidigt sich mit einem Schild. Da er nicht angreift, dient er lediglich als Blockade. Zu besiegen ist er nur, wenn er sein Schild hochhebt oder verliert (etwa durch einen Bombenangriff). Er kann durch zeitlich gut abgestimmte Angriffe überwältigt werden.
 
-Der **Drache** ist ein leicht über dem Boden schwebender Gegner, der durch Schläge mit seinen Flügeln alle Imps vor ihm nach hinten wirft. Durch sein Hoch- und Runterschweben kann er nur bei "Tiefstflug" angegriffen werden, auch hier ist wieder Timing gefragt.
+Der **Drache** fliegt auf und ab und kann durch Flügelschläge alle Kobolde vor ihm nach hinten werfen. Lediglich direkt über dem Boden kann er angegriffen werden.
 
-Der **Wurm** ist ein Gegner der ähnlich "Jabba The Hood" aussehen soll und die Imps vor ihm verschlingt und diese nach einer gewissen Zeit wieder auspuckt, damit diese weiter kämpfen können. Er kann ganz normal durch Bodenangriffe besiegt werden und kann nicht direkt angreifen. (EVTL.: Mit Bombenleger von innen heraus zerstörbar, Spezial-Level)
+Der **Wurm** orientiert sich optisch an Jabba The Hood aus dem Starwars-Universum. Er verschlingt Kobolde und spuckt diese nach einer gewissen Zeitspanne wieder aus. Zu besiegen ist er durch normale Angriffe. Er selbst kann nicht direkt angreifen. (EVTL.: Mit Bombenleger von innen heraus zerstörbar, Spezial-Level)
 
-Der **Explosive** ist ein Chemiker, der nach der Attacke einen Countdown laufen lässt und nach Ablauf alles explodieren lässt, Ziel ist es hinter einem Schild-Imp so viele Attack-Imps wie möglich zu sammeln und den Gegner runter zu "bursten".
+Der **Explosive** ist ein Chemiker, der nach Ablauf einer bestimmten Zeit eine enorme Explosion herbeiführt. Ziel des Spielers muss also sein, ihn schnellstmöglich zu besiegen.
 
-Der **Hexenmeister** kann feindliche Imps beschwören, diese kommen aus einem Portal hinter ihm. Er besitzt keine Verteidigung, sollte jedoch so schnell wie möglich getötet werden, da ansonsten immer mehr feindliche Imps spawnen.
+Der **Hexenmeister** kann feindliche Kobolde aus einem Portal beschwören. Er sollte schnellstmöglich ausgeschaltet werden, um eine Übermacht an gegnerischen Einheiten zu verhindern.
 
-Der **Werwolf** ist ein Gegner der zuerst ein normaler Schwertkämpfer ist, der genauso zuschlägt wie der Troll. Nach genug erhaltenem Schaden verwandelt sich dieser jedoch in einen Werwolf und greift mit beiden Händen wesentlich schneller an und kann auch Schild-Imps nach 2-3 Schlägen töten.
+Der **Werwolf** ist zunächst ein Schwertkämpfer ist, dessen Angriffsverhalten dem des Trolls entspricht. Nach einigem erhaltenem Schaden verwandelt er sich in einen Werwolf und greift nun wesentlich schneller an, ja kann sogar Kobolde mit einem Schild überwinden.
 
-Der **König** (Endboss) ist mit Schild und Schwert ausgerüstet und kann die Imps durch einen Schildschlag nach hinten werfen, ähnlich dem Drachen. Zudem verbindet er die Angriffsvariante des Trolls und kann die Imps vor ihm töten.
+Der **König** (Endboss) ist mit Schild und Schwert ausgerüstet und kann Kobolde durch einen Schildschlag nach hinten werfen. Sein Angriffsverhalten entspricht dem des Trolls.
 
 # Handlungsverlauf
 
