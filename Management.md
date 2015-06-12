@@ -1,7 +1,7 @@
 # Aufgabenverteilung
 
 **David:**
-Coding, Asseterstellung, Animation
+Programmierung, Asseterstellung, Animation
 
 **Tobias:**
 Asseterstellung, Userinterface
