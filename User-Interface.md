@@ -3,7 +3,7 @@ Die Benutzeroberfläche, die in einem Level angezeigt wird, besteht aus folgende
 # Komponenten #
 
 * Eine braune Holzleiste soll am unteren Bildschirmrand platziert werden.
-* Eine Reihe von Knöpfen dienen dazu, Kobolden Berufe zuzuweisen.
+* Eine Reihe von Knöpfen dient dazu, Kobolden Berufe zuzuweisen.
 
 # Implementierung #
 
