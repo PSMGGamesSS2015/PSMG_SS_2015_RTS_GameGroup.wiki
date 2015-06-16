@@ -1,12 +1,12 @@
 # Spielcharaktere
 
-Der Spieler befehligt eine Horde verschiedener Monstertypen, die sich in einer unterirdischen Höhlenwelt befinden und sich gegen ihre Umgebung und andere Kreaturen zur Wehr setzen müssen. Die Monster sind vor allem in der Masse effektiv, alleine aber unbeholfen und einfältig – ein jedes kann nur eine einzelne Aufgabe erledigen.
+Der Spieler befehligt eine Horde Imps, welchen er verschiedene Berufe vergeben kann. Diese sind an der Oberfläche der Welt heimisch und befindet sich auf dem Weg in den Untergrund, um die Prinzessin des guten König der Unterwelt zu entführen. Auf diesem Weg muss der Spieler verschiedene Rätsel und Wege tiefer in die Unterwelt finden und lösen.
 
 Das Repertoire gegnerischer Einheiten umfasst andere Ungeheuer und Helden, die sich durch die Spielwelt bewegen und jeweils bestimmte Eigenschaften und Verhaltensmuster haben.
 
 ## Berufe
 
-Bisher sind folgende Berufe für die Kobolde angedacht.
+Bisher sind folgende Berufe für die Imps angedacht.
 
 Der **Arbeitslose** läuft so lange in eine Richtung, bis er auf ein Hindernis trifft. Dann dreht er um.
 
@@ -24,7 +24,7 @@ Der **Pfuscher** ist ein Mechaniker, der Schalter betätigen, Maschinen bedienen
 
 Der **Schwarzenegger** kann Gegenstände tragen, Steinblöcke als Plattform für andere Kobolde in die Luft halten und Kobolde werfen, wenn er an einer Wurfstelle steht.
 
-Weitere, noch nicht fest eingeplante oder aussortierte Ideen:
+Weitere, aussortierte Ideen:
 - Der **Kleckser** ist ein Maler, der etwa Türen in ein Level malen oder andere Kobolde in bestimmten Farben einfärben kann.
 - Der **Plagegeist** ist ein Fernkämpfer mit einer Steinschleuder. Auch er bleibt stehen, wenn er ausgebildet wird. Er verschießt Projektile auf einer gekrümmten Flugbahn, die auch eigene Einheiten treffen können.
 - Der **Minnesänger** kann Glas und Eis zersingen und Gegner betören. Auch er bleibt stehen, wenn er ausgebildet wird.
@@ -43,16 +43,18 @@ Der **Wurm** orientiert sich optisch an Jabba The Hood aus dem Starwars-Universu
 
 Der **Explosive** ist ein Chemiker, der nach Ablauf einer bestimmten Zeit eine enorme Explosion herbeiführt. Ziel des Spielers muss also sein, ihn schnellstmöglich zu besiegen.
 
+Der **König** (Endboss) ist mit Schild und Schwert ausgerüstet und kann Kobolde durch einen Schildschlag nach hinten werfen. Sein Angriffsverhalten entspricht dem des Trolls.
+
+
+Weitere ausgemusterte Gegnerfiguren:
+
 Der **Hexenmeister** kann feindliche Kobolde aus einem Portal beschwören. Er sollte schnellstmöglich ausgeschaltet werden, um eine Übermacht an gegnerischen Einheiten zu verhindern.
 
 Der **Werwolf** ist zunächst ein Schwertkämpfer ist, dessen Angriffsverhalten dem des Trolls entspricht. Nach einigem erhaltenem Schaden verwandelt er sich in einen Werwolf und greift nun wesentlich schneller an, ja kann sogar Kobolde mit einem Schild überwinden.
-
-Der **König** (Endboss) ist mit Schild und Schwert ausgerüstet und kann Kobolde durch einen Schildschlag nach hinten werfen. Sein Angriffsverhalten entspricht dem des Trolls.
-
 # Handlungsverlauf
 
 -
 
 # Spielwelt
 
-Es handelt sich um eine unterirdische Höhlenwelt, die Ideen aus der mittelalterlichen Fantasiewelt aufgreift und überzeichnet. So sind Level vorhanden die im normalem Untergrund ablaufen, als auch Level die sich in unterirdischen Burgen abspielen oder aber auch in der "Hölle".
+Es handelt sich um eine Mischung aus oberflächige und unterirdische Spielwelt, die Ideen aus der mittelalterlichen Fantasiewelt aufgreift und überzeichnet. So sind Level vorhanden die im normalem Untergrund ablaufen, als auch Level die sich in Burgen abspielen oder aber auch in der "Hölle".
