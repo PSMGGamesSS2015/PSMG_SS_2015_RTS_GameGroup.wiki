@@ -6,11 +6,11 @@ Zunächst werden die Grafiken in einem Grafikprogramm aus einzelnen Komponenten 
 
 ## Einblenden zusätzlicher Objekte ##
 
-Ein Kobold kann verschiedene Berufe erhalten. Wird ihm ein solcher zugewiesen, werden die entsprechenden gameObjects eingeblendet, indem die daraufliegenden SpriteRenderer auf enabled gesetzt werden.
+Ein Imp kann verschiedene Berufe erhalten. Wird ihm ein solcher zugewiesen, werden die entsprechenden gameObjects eingeblendet, indem die daraufliegenden SpriteRenderer auf enabled gesetzt werden.
 
 ## Animationen auf verschiedenen Komponenten eines zusammengesetzten GameObjects ##
 
-Der Kobold enthält neben den Animationen für das gesamte Objekt nochmals Animationen für einzelne Bestandteile. Etwa kann der Kopf blinzeln und den Mund bewegen. Auf dem GameObject 'Head' eines Kobold liegt deshalb ein eigener AnimatorController. Wichtig bei diesem Vorgehen ist, dass die einzelnen Controller erst zugewiesen werden, wenn alle Animationen vorliegen, da es ansonsten zu Problemen bei der Auswahl von Objekten im Animations-Aufnahmemodus kommt.
+Der Kobold enthält neben den Animationen für das gesamte Objekt nochmals Animationen für einzelne Bestandteile. Etwa kann der Kopf, die Augen oder auch die Arme bewegt werden. Auf dem GameObject 'Head' eines Kobold liegt deshalb ein eigener AnimatorController. Wichtig bei diesem Vorgehen ist, dass die einzelnen Controller erst zugewiesen werden, wenn alle Animationen vorliegen, da es ansonsten zu Problemen bei der Auswahl von Objekten im Animations-Aufnahmemodus kommt.
 
 ## Einbindung der Animationen im Code ##
 
