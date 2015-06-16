@@ -32,7 +32,7 @@ In der Standardvariante müssen Einheiten von A nach B gelangen. Es ist auch den
 
 # Levels
 
-![Tutorial-Level](http://imgur.com/H8OHziJ)
+![Tutorial-Level](http://i.imgur.com/H8OHziJ.jpg)
 ![Level 1](http://i.imgur.com/CBxXWcT.jpg)
 ![Level 2](http://i.imgur.com/NaR9ih0.jpg)
 
