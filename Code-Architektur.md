@@ -10,7 +10,7 @@ Imperator setzt in den übergeordneten Komponenten auf eine modulare Struktur: d
 
 ## Sichtbare Komponenten (Controller) ##
 
-Die Kommunikation zwischen einzelnen Spielobjekten findet (bislang) direkt über Methodenaufrufe statt. Der Controller stellt das übergeordnete Code-Objekt eines sichtbaren GameObjects dar. Kommunizieren verschiedene Skripts miteinander, die auf unterschiedlichen GameObjects liegen, so funktioniert die Kommunikation über die Controller.
+Die Kommunikation zwischen einzelnen Spielobjekten findet direkt über Methodenaufrufe statt. Der Controller stellt das übergeordnete Code-Objekt eines sichtbaren GameObjects dar. Kommunizieren verschiedene Skripts miteinander, die auf unterschiedlichen GameObjects liegen, so funktioniert die Kommunikation über die Controller.
 
 ## Service ##
 
