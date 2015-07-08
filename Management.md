@@ -1,13 +1,13 @@
 # Aufgabenverteilung
 
 **David:**
-Programmierung, Asseterstellung, Animation
+Programmierung, Asseterstellung, Animation, Text- & Leveldesign
 
 **Tobias:**
 Asseterstellung, Userinterface
 
 **Jan:**
-Leveldesign, Sounddesign, Animation, Usertests
+Text- & Leveldesign, Sounddesign, Animation, Usertests
 
 
 # Projektplan
