@@ -29,8 +29,10 @@ Es handelt sich um eine Mischung aus oberflächige und unterirdische Spielwelt, 
 
 # Levels
 
-![Tutorial-Level](http://i.imgur.com/H8OHziJ.jpg)
-![Level 1](http://i.imgur.com/CBxXWcT.jpg)
-![Level 2](http://i.imgur.com/NaR9ih0.jpg)
+![Level 1 - Imp-Gebirge](http://i.imgur.com/H8OHziJ.jpg)
+![Level 2 - Schloss Tortenguss: Eingangsbereich:](http://i.imgur.com/ADUxQiN.png)
+![Level 3 - Schloss Tortenguss: Backstübchen:](http://i.imgur.com/73aM2y1.png)
+![Level 4 - Schloss Tortenguss: Eingangsbereich (Flucht):](http://i.imgur.com/ADUxQiN.png)
+![Level 5 - Imp-Gebirge (Feier):]()
 
 Das Ziel ist es von der Oberwelt in den Untergrund zu gelangen und dort die Prinzessin des guten Königs zu entführen. Weitere Level werden noch ergänzt.
