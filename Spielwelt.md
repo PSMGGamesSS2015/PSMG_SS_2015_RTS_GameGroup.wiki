@@ -15,12 +15,6 @@ Folgende Berufe können einem Imp zugewiesen werden:
 - Der **Feuerteufel** hat eine Fackel, mit welcher er Licht in dunkle Räume bringt, Eis schmilzt und Brennbares anzündet.
 - Der **Schwarzenegger** kann Gegenstände tragen, Steinblöcke als Plattform für andere Kobolde in die Luft halten und Kobolde werfen, wenn er an einer Wurfstelle steht.
 
-Weitere, aussortierte Ideen:
-- Der **Kleckser** ist ein Maler, der etwa Türen in ein Level malen oder andere Kobolde in bestimmten Farben einfärben kann.
-- Der **Plagegeist** ist ein Fernkämpfer mit einer Steinschleuder. Auch er bleibt stehen, wenn er ausgebildet wird. Er verschießt Projektile auf einer gekrümmten Flugbahn, die auch eigene Einheiten treffen können.
-- Der **Minnesänger** kann Glas und Eis zersingen und Gegner betören. Auch er bleibt stehen, wenn er ausgebildet wird.
-- Der **Pfuscher** ist ein Mechaniker, der Schalter betätigen, Maschinen bedienen und Strom aus- und anschalten kann.
-
 ## Gegnertypen
 
 Bislang sind folgende Gegnertypen angedacht:
@@ -28,13 +22,6 @@ Bislang sind folgende Gegnertypen angedacht:
 - Der **Ritter** verteidigt sich mit einem Schild. Da er nicht angreift, dient er lediglich als Blockade. Zu besiegen ist er nur, wenn er sein Schild hochhebt oder verliert (etwa durch einen Bombenangriff). Er kann durch zeitlich gut abgestimmte Angriffe überwältigt werden.
 - Der **Drache** fliegt auf und ab und kann durch Flügelschläge alle Kobolde vor ihm nach hinten werfen. Lediglich direkt über dem Boden kann er angegriffen werden.
 - Der **König** (Endboss) ist mit Schild und Schwert ausgerüstet und kann Kobolde durch einen Schildschlag nach hinten werfen. Sein Angriffsverhalten entspricht dem des Trolls.
-
-Ausgemusterte Gegnerfiguren:
-- Der **Hexenmeister** kann feindliche Kobolde aus einem Portal beschwören. Er sollte schnellstmöglich ausgeschaltet werden, um eine Übermacht an gegnerischen Einheiten zu verhindern.
-- Der **Werwolf** ist zunächst ein Schwertkämpfer ist, dessen Angriffsverhalten dem des Trolls entspricht. Nach einigem erhaltenem Schaden verwandelt er sich in einen Werwolf und greift nun wesentlich schneller an, ja kann sogar Kobolde mit einem Schild überwinden.
-# Handlungsverlauf
-- Der **Wurm** orientiert sich optisch an Jabba The Hood aus dem Starwars-Universum. Er verschlingt Kobolde und spuckt diese nach einer gewissen Zeitspanne wieder aus. Zu besiegen ist er durch normale Angriffe. Er selbst kann nicht direkt angreifen. (EVTL.: Mit Bombenleger von innen heraus zerstörbar, Spezial-Level)
-- Der **Explosive** ist ein Chemiker, der nach Ablauf einer bestimmten Zeit eine enorme Explosion herbeiführt. Ziel des Spielers muss also sein, ihn schnellstmöglich zu besiegen.
 
 # Spielwelt
 
