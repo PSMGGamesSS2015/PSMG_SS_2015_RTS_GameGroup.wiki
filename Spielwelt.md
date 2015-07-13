@@ -6,21 +6,14 @@ Das Repertoire gegnerischer Einheiten umfasst andere Ungeheuer und Helden, die s
 
 ## Berufe
 
-Bisher sind folgende Berufe für die Imps angedacht.
+Folgende Berufe können einem Imp zugewiesen werden:
 
-Der **Arbeitslose** läuft so lange in eine Richtung, bis er auf ein Hindernis trifft. Dann dreht er um.
-
-Der **Piekser** kann Gegner mit einem Speer angreifen, gemeinsam mit einem Beschützer einen Kampftrupp bilden und Blasen zerplatzen.
-
-Der **Feigling** trägt einen großen Schild. Er bleibt stehen, wenn er ausgebildet wird, wehrt gegnerische Angriffe ab und kann Licht- und Energiestrahlen reflektieren.
-
-Der **Leiterträger** legt Leitern an Vorsprünge an oder überbrückt damit Abgründe. Sobald eine Leiter angelegt ist, verliert er seinen Beruf wieder.
-
-Der **Sprengmeister** zündet nach einer bestimmten Zeit eine Bombe und kann damit Materialien zersprengen. Er verliert dann seinen Beruf wieder.
-
-Der **Feuerteufel** hat eine Fackel, mit welcher er Licht in dunkle Räume bringt, Eis schmilzt und Brennbares anzündet.
-
-Der **Pfuscher** ist ein Mechaniker, der Schalter betätigen, Maschinen bedienen und Strom aus- und anschalten kann.
+- Der **Arbeitslose** läuft so lange in eine Richtung, bis er auf ein Hindernis trifft. Dann dreht er um.
+- Der **Piekser** kann Gegner mit einem Speer angreifen, gemeinsam mit einem Beschützer einen Kampftrupp bilden und Blasen zerplatzen.
+- Der **Feigling** trägt einen großen Schild. Er bleibt stehen, wenn er ausgebildet wird, wehrt gegnerische Angriffe ab und kann Licht- und Energiestrahlen reflektieren.
+- Der **Leiterträger** legt Leitern an Vorsprünge an oder überbrückt damit Abgründe. Sobald eine Leiter angelegt ist, verliert er seinen Beruf wieder.
+- Der **Sprengmeister** zündet nach einer bestimmten Zeit eine Bombe und kann damit Materialien zersprengen. Er verliert dann seinen Beruf wieder.
+- Der **Feuerteufel** hat eine Fackel, mit welcher er Licht in dunkle Räume bringt, Eis schmilzt und Brennbares anzündet.
 
 Der **Schwarzenegger** kann Gegenstände tragen, Steinblöcke als Plattform für andere Kobolde in die Luft halten und Kobolde werfen, wenn er an einer Wurfstelle steht.
 
@@ -28,6 +21,7 @@ Weitere, aussortierte Ideen:
 - Der **Kleckser** ist ein Maler, der etwa Türen in ein Level malen oder andere Kobolde in bestimmten Farben einfärben kann.
 - Der **Plagegeist** ist ein Fernkämpfer mit einer Steinschleuder. Auch er bleibt stehen, wenn er ausgebildet wird. Er verschießt Projektile auf einer gekrümmten Flugbahn, die auch eigene Einheiten treffen können.
 - Der **Minnesänger** kann Glas und Eis zersingen und Gegner betören. Auch er bleibt stehen, wenn er ausgebildet wird.
+- Der **Pfuscher** ist ein Mechaniker, der Schalter betätigen, Maschinen bedienen und Strom aus- und anschalten kann.
 
 ## Gegnertypen
 
@@ -39,21 +33,18 @@ Der **Ritter** verteidigt sich mit einem Schild. Da er nicht angreift, dient er 
 
 Der **Drache** fliegt auf und ab und kann durch Flügelschläge alle Kobolde vor ihm nach hinten werfen. Lediglich direkt über dem Boden kann er angegriffen werden.
 
-Der **Wurm** orientiert sich optisch an Jabba The Hood aus dem Starwars-Universum. Er verschlingt Kobolde und spuckt diese nach einer gewissen Zeitspanne wieder aus. Zu besiegen ist er durch normale Angriffe. Er selbst kann nicht direkt angreifen. (EVTL.: Mit Bombenleger von innen heraus zerstörbar, Spezial-Level)
 
-Der **Explosive** ist ein Chemiker, der nach Ablauf einer bestimmten Zeit eine enorme Explosion herbeiführt. Ziel des Spielers muss also sein, ihn schnellstmöglich zu besiegen.
 
 Der **König** (Endboss) ist mit Schild und Schwert ausgerüstet und kann Kobolde durch einen Schildschlag nach hinten werfen. Sein Angriffsverhalten entspricht dem des Trolls.
 
 
-Weitere ausgemusterte Gegnerfiguren:
+Ausgemusterte Gegnerfiguren:
 
-Der **Hexenmeister** kann feindliche Kobolde aus einem Portal beschwören. Er sollte schnellstmöglich ausgeschaltet werden, um eine Übermacht an gegnerischen Einheiten zu verhindern.
-
-Der **Werwolf** ist zunächst ein Schwertkämpfer ist, dessen Angriffsverhalten dem des Trolls entspricht. Nach einigem erhaltenem Schaden verwandelt er sich in einen Werwolf und greift nun wesentlich schneller an, ja kann sogar Kobolde mit einem Schild überwinden.
+- Der **Hexenmeister** kann feindliche Kobolde aus einem Portal beschwören. Er sollte schnellstmöglich ausgeschaltet werden, um eine Übermacht an gegnerischen Einheiten zu verhindern.
+- Der **Werwolf** ist zunächst ein Schwertkämpfer ist, dessen Angriffsverhalten dem des Trolls entspricht. Nach einigem erhaltenem Schaden verwandelt er sich in einen Werwolf und greift nun wesentlich schneller an, ja kann sogar Kobolde mit einem Schild überwinden.
 # Handlungsverlauf
-
--
+- Der **Wurm** orientiert sich optisch an Jabba The Hood aus dem Starwars-Universum. Er verschlingt Kobolde und spuckt diese nach einer gewissen Zeitspanne wieder aus. Zu besiegen ist er durch normale Angriffe. Er selbst kann nicht direkt angreifen. (EVTL.: Mit Bombenleger von innen heraus zerstörbar, Spezial-Level)
+- Der **Explosive** ist ein Chemiker, der nach Ablauf einer bestimmten Zeit eine enorme Explosion herbeiführt. Ziel des Spielers muss also sein, ihn schnellstmöglich zu besiegen.
 
 # Spielwelt
 
