@@ -27,11 +27,3 @@ Die hauptsächliche Interaktionsmöglichkeit des Spielers ist das Verteilen der 
 # Spielmodi
 
 In der Standardvariante müssen Einheiten von A nach B gelangen. Es ist auch denkbar, dass eine eigene Einheit sicher durch den Level gebracht werden muss oder dass es einen Endgegner zu besiegen gilt.
-
-# Levels
-
-![Tutorial-Level](http://i.imgur.com/H8OHziJ.jpg)
-![Level 1](http://i.imgur.com/CBxXWcT.jpg)
-![Level 2](http://i.imgur.com/NaR9ih0.jpg)
-
-Das Ziel ist es von der Oberwelt in den Untergrund zu gelangen und dort die Prinzessin des guten Königs zu entführen. Weitere Level werden noch ergänzt.
