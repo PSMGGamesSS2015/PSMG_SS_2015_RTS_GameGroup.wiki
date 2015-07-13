@@ -44,4 +44,6 @@ Es handelt sich um eine Mischung aus oberflächige und unterirdische Spielwelt, 
 **Level 5 - Imp-Gebirge (Feier):**
 ![Level 5 - Imp-Gebirge (Feier):](http://i.imgur.com/H8OHziJ.jpg)
 
+
+**Ziel:**
 Das Ziel ist es von der Oberwelt in den Untergrund zu gelangen und dort die Prinzessin des guten Königs zu entführen. Weitere Level werden noch ergänzt.
