@@ -14,11 +14,11 @@ Zentrale Ressourcen des Spielers sind dabei die Anzahl der zu vergebenen Berufe 
 
 Die Imps spawnen am Anfang des Levels und gehen vorwärts bis ihnen ein Beruf zugeteilt wird, oder aber ein Hindernis die Vorwärtsbewegung behindert. Dann ändert der Imp seine Gehrichtung.
 Wählt der Spieler einen Einheitentyp aus, so wird dieser durch einen Kreis um die Beine markiert und es kann ihm ein Beruf zugeteilt werden.
-Es besteht eine Obergrenze anEinheiten. Wird diese überschritten, so wird die älteste Einheit entfernt und eine neue hinzugefügt. Eine Abklingzeit beim Losschicken von Einheiten sorgt dafür, dass kein Einheitenüberschuss besteht und verlangt dem Spieler gutes Timing ab.
+Es besteht eine Obergrenze an zu vergebenden Instanzen pro Beruf: Beispielsweise können in einem Level gleichzeitig nicht mehr als vier Schildträger und nicht mehr als ein Sprengmeister gleichzeitig erlaubt sein.
 
 # Gewinnbedingungen
 
-Ein Level wird dadurch gewonnen, dass eine oder mehrere Einheiten das Ziel erreichen. Dabei sind verschiedene Varianten denkbar. So könnte verlangt werden, dass eine bestimmte Einheit das Ziel erreichen muss oder dass eine gewisse Anzahl an Imps unbeschadet dorthin gelangen muss.
+Ein Level wird dadurch gewonnen, dass eine Einheiten einen Zielort in einem Level erreicht. Dabei sind verschiedene Varianten spielbar: In der Grundeinstellung erhält der Spieler einen neuen Kobold, wenn er einen verliert. Das Nachkommen von Kobolden kann er jedoch deaktivieren, um eine größere Herausforderung zu erleben.
 
 # Controls
 
