@@ -10,7 +10,7 @@ Asseterstellung, Userinterface
 Text- & Leveldesign, Sounddesign, Animation, Usertests
 
 
-# Projektplan
+# Projektverlauf
 
 Erste Sprintreview: Ein testbarer Prototyp soll Rückmeldung zum Spielkonzept bringen.
 
