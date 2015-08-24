@@ -10,6 +10,12 @@ Die Levels bestehen aus Start- und Zielpunkt und einer Strecke zwischen diesen b
 Der Spieler muss den Imps die passenden Berufe rechtzeitig geben, damit diese die Hindernisse überwinden können. Zum Beispiel hilft ein Leiterträger dabei, Anstiege zu überwinden oder ein Bombenleger sprengt Mauern aus dem Weg. Die Imp-Berufe lassen sich nochmals grob unterteilen: einige manipulieren die Umgebung, andere bekämpfen bzw. schützen vor gegnerischen Einheiten.
 Zentrale Ressourcen des Spielers sind dabei die Anzahl der zu vergebenen Berufe für die Imps.
 
+(zu überarbeiten)
+- Start-, Ziel- und Checkpunkt
+- Hindernisse
+- Gegner
+- Rätsel
+
 # Regelwerk
 
 Die Imps spawnen am Anfang des Levels und gehen vorwärts bis ihnen ein Beruf zugeteilt wird (bleibt nur bei Feigling stehen), oder aber ein Hindernis die Vorwärtsbewegung behindert. Dann ändert der Imp seine Gehrichtung.
