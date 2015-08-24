@@ -45,4 +45,4 @@ Fünftes Sprintreview am 17. August 2015: Es sollen alle Level final implementie
 * **Persistente Datenspeicherung**: In der Abgabeversion kann Imperator keine Daten dauerhaft Speichern. Der Wechsel zwischen einzelnen Level geschieht im Spielverlauf oder über die verschiedenen Menüs.
 * **Einstellungs-Menü**: Ein Einstellungsmenü für Parameter wie etwa die Lautstärke einzelner Audiospuren oder das Einstellen des Schwierigkeitsgrads war anfänglich geplant, wurde jedoch aus Zeitgründen nicht umgesetzt. 
 * **Verschiedene Siegbedingungen**: Ursprünglich waren verschiedene Siegbedingungen geplant, etwa „Beschütze die Prinzessin“ oder „Verliere nicht mehr als drei Kobolde“.
-* **Weitere Berufe für Kobolde**: Weitere Berufe für einen Kobold waren zunächst angedacht, beispielsweise ein Pfuscher (=Handwerker), der Schraubenschlüssel und Magnet mit sich trägt, und ein Plagegeist mit einer Steinschleuder.
+* **Weitere Berufe für Kobolde**: Weitere Berufe für einen Kobold waren zunächst angedacht, beispielsweise ein _Pfuscher_ (=Handwerker), der Schraubenschlüssel und Magnet mit sich trägt, und ein _Plagegeist_ mit einer Steinschleuder.
