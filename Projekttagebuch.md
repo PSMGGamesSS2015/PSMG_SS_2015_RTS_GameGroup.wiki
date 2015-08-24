@@ -21,3 +21,6 @@ Drittes Sprintreview am 12. Juni 2015: Es soll das erste Level komplett spielbar
 Viertes Sprintreview am 3. Juli 2015: Es sollen weitere Assets (Drachen und König) inkl. der Animationen eingefügt werden. Außerdem auch Erstellung und Einbindung von Level 2 und 3. Sowieso diverse Bugfixes
 
 Fünftes Sprintreview am 17. August 2015: Es sollen alle Level final implementiert sein inkl. aller Animationen und Sounds. Restliche Zeit nur noch für Debbugging und weitere Feinheiten.
+
+# Aufgetretene Probleme
+(noch zu erledigen)
