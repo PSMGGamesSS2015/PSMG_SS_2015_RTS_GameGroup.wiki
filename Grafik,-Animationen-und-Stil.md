@@ -1,4 +1,6 @@
-# Grafische Ebenen
+# Stil #
+
+# Grafiken #
 
 Die grafischen Ebenen lauten in aufsteigender Reihenfolge:
 
@@ -9,15 +11,15 @@ Die grafischen Ebenen lauten in aufsteigender Reihenfolge:
 * Vordergrund
 * UI
 
-# Dunkelheit
+## Dunkelheit ##
 
 Die einfachste Lösung besteht darin, das Material zu verdunkelnder Sprites auf Sprites-Diffuse zu setzen. Durch eine Lichtquelle können die entsprechenden Sprites dann erhellt werden.
 
-# Grundkonzept #
+## Grundkonzept ##
 
 Zunächst werden die Grafiken in einem Grafikprogramm aus einzelnen Komponenten zusammengebaut. Diese werden dann nebeneinander gelegt und als .png exportiert. Im Spiele werden die Objekte dann aus einzelnen GameObjects wieder zusammengebaut, die jeweils einen eigenen SpriteRenderer besitzen. 
 
-# Besonderheiten #
+# Animationen #
 
 ## Einblenden zusätzlicher Objekte ##
 
