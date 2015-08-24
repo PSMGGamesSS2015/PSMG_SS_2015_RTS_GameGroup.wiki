@@ -37,5 +37,12 @@ Fünftes Sprintreview am 17. August 2015: Es sollen alle Level final implementie
 * **Hauptmenü, InGame-Menü, Pausenmenü**: Aufwendig gestaltete Menüs führen den Spieler durch das Spiel und sorgen dafür, dass er stets Übersicht und Kontrolle behält.
 * **König Krümelbart, Ritter, Troll, Drache, Prinzessin Koboldigunde**: _Imperator_ bevölkert seine Spielwelt mit Charakteren, die im Gedächtnis bleiben. Die einzelnen Gegnertypen verlangen dabei unterschiedliche Herangehensweisen und können meist auf mehrerlei Art mit den spielergesteuerten Kobolden interagieren. 
 
-
 # Nicht umgesetzte Vorhaben
+
+* **Kampf gegen König Krümelbart**: Krümelbart ist der Bösewicht in Imperator. Deshalb war eine eigene Szene geplant, in der der Kampf gegen den König inszeniert werden sollte. Geplant war, dass dabei alle Berufe zum Einsatz kommen: Der König kann mit seinem Schwert angreifen und Mehlsäcke werfen: Ziel ist es, Kobolde so als Ziele für die Säcke positionieren, dass die Säcke in einen Ofen fallen. Dieser backt dann daraus einen Kuchen, den der Schwarzenegger-Kobold dem König zuwirft. Während er diesen verzehrt, ist er durch den Speerträger angreifbar.
+* **Mehr Level im Stilset von Koboldingen, dem Rotgebirge und Schloss Tortenguss**
+* **Stilset Zimtwald**: Es war eigenes Stilset für einen Wald war geplant. Mögliche Interaktionselemente wären etwa Blätter und Äste, die als Sprungfedern dienen, oder sich biegen, wenn Gewicht darauf platziert wird. 
+* **Persistente Datenspeicherung**: In der Abgabeversion kann Imperator keine Daten dauerhaft Speichern. Der Wechsel zwischen einzelnen Level geschieht im Spielverlauf oder über die verschiedenen Menüs.
+* **Einstellungs-Menü**: Ein Einstellungsmenü für Parameter wie etwa die Lautstärke einzelner Audiospuren oder das Einstellen des Schwierigkeitsgrads war anfänglich geplant, wurde jedoch aus Zeitgründen nicht umgesetzt. 
+* **Verschiedene Siegbedingungen**: Ursprünglich waren verschiedene Siegbedingungen geplant, etwa „Beschütze die Prinzessin“ oder „Verliere nicht mehr als drei Kobolde“.
+* Weitere Berufe für Kobolde: Weitere Berufe für einen Kobold waren zunächst angedacht, beispielsweise ein Pfuscher (=Handwerker), der Schraubenschlüssel und Magnet mit sich trägt, und ein Plagegeist mit einer Steinschleuder.
