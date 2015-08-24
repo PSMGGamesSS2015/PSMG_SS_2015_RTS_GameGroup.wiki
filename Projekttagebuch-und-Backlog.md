@@ -1,5 +1,7 @@
 # Aufgabenverteilung
 
+_Imperator_ stellte im Kurs die kleinste Entwicklergruppe mit lediglich drei Mitgliedern.
+
 **David:**
 Programmierung, Asseterstellung, Animation, Text- & Leveldesign
 
@@ -9,8 +11,13 @@ Asseterstellung, Userinterface
 **Jan:**
 Text- & Leveldesign, Sounddesign, Animation, Usertests
 
+# Tasks und Priorisierung
 
-# Projektverlauf
+(TODO)
+
+# Projektverlauf und Meilensteinbericht
+
+(TODO)
 
 Erste Sprintreview: Ein testbarer Prototyp soll Rückmeldung zum Spielkonzept bringen.
 
