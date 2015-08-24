@@ -1,5 +1,7 @@
 # Stil #
 
+(noch zu erledigen)
+
 # Grafiken #
 
 Die grafischen Ebenen lauten in aufsteigender Reihenfolge:
