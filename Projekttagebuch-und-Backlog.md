@@ -24,3 +24,5 @@ Fünftes Sprintreview am 17. August 2015: Es sollen alle Level final implementie
 
 # Aufgetretene Probleme
 (noch zu erledigen)
+
+# Nicht umgesetzte Vorhaben
