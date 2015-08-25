@@ -1,6 +1,6 @@
 # Charaktere
 
-Der Spieler befehligt eine Horde Kobolde (auch Imps genannt), denen er verschiedene Berufe zuweisen kann. Diese wohnen im kleinen Dorf Koboldingen im Rotgebirge. Der nimmersatte König Krümelbart hat ihre Prinzessin Koboldigunde entführt. Sie ist die beste Bäckerin in der Welt von _Imperator_ und soll den König bis in alle Ewigkeit mit Kuchen versorgen. Aufgabe des Spielers ist es, Koboldigunde zu befreien.
+Der Spieler befehligt eine Horde Kobolde (auch Imps genannt), denen er verschiedene Berufe zuweisen kann. Diese wohnen im kleinen Dorf Koboldingen im Rotgebirge. Der nimmersatte _König Krümelbart_ hat ihre _Prinzessin Koboldigunde_ entführt. Sie ist die beste Bäckerin in der Welt von _Imperator_ und soll den König bis in alle Ewigkeit mit Kuchen versorgen. Aufgabe des Spielers ist es, Koboldigunde zu befreien.
 
 ## Die Kobolde
 
@@ -24,7 +24,7 @@ Bislang sind folgende Gegnertypen angedacht:
 * Der **König Krümelbart** ist mit Schild und Schwert ausgerüstet. Er kann Kobolde durch einen Schildschlag nach hinten werfen und sie mit dem Schwert zerschnipseln. In bestimmten Zeitabständen wirft er zudem einen Mehlsack nach dem ihm am Nächsten stehenden Kobold.
 
 Weitere Figuren:
-
+* **Prinzessin Koboldigunde** ist die beste Bäckerin in der Erzählwelt von _Imperator_. Sie siecht und backt im Verlies von _Schloss Tortenguss_, aus dem der Spieler sie retten muss.
 
 # Spielwelt
 
