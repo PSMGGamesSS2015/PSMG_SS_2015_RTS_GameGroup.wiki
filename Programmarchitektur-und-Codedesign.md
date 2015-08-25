@@ -24,10 +24,12 @@ Im Folgenden wird kurz die Logik beschrieben, die aufgerufen wird, wenn das Spie
 
 * Ein **Loader-Skript** instanziiert eine GameManager-Objekt, das so konfiguriert wird, dass es beim Laden eines Levels nicht zerstört wird.
 * Das **GameManager-Skript** erstellt alle weiteren Manager-Skripte und konfiguriert die Kommunikation zwischen ihnen.
-* Der **LevelManager** lädt Levels und informiert interessierte Klassen darüber. Beim Laden kann ihm eine LevelConfig mitgegeben werden, in der einige Festlegungen enthalten sind, wie etwa die maximale Anzahl an Kobolden oder die Berufe, die zu **Levelbeginn** vergeben werden können. Er schickt über ein Observer-Interface die geladenen Level an interessierte Klassen. Im Level-Objekt sind die wichtigsten Objekte wie etwa Start und Ziel gekapselt, so dass sie im weiteren Code leicht zugänglich sind und nicht umständlich neu gesucht werden müssen.
+* Der **LevelManager** lädt Levels und informiert interessierte Klassen darüber. Beim Laden kann ihm eine **LevelConfig** mitgegeben werden, in der einige Festlegungen enthalten sind, wie etwa die maximale Anzahl an Kobolden oder die Berufe, die zu Levelbeginn vergeben werden können. Er schickt über ein Observer-Interface die geladenen Level an interessierte Klassen. Im **Level**-Objekt sind die wichtigsten Objekte wie etwa Start und Ziel gekapselt, so dass sie im weiteren Code leicht zugänglich sind und nicht umständlich neu gesucht werden müssen.
 * Der **ImpManager** erzeugt und verwaltet die Kobolde in den einzelnen Levels.
 * Der **InputManager** verwaltet Nutzereingaben.
 * der **UIManager** erzeugt und verwaltet in den einzelnen Levels die Benutzeroberfläche.
 
-# Referenzen #
+# Weitere Hinweise #
 
+* **Referenzen**: Um im Code bequem auf Sounds, Animationen, Tags, Ebenen und Szenen zugreifen zu können, wurden Referenzdateien angelegt, die Konstanten für die entsprechenden Dateien enthalten.
+* **Figuren**: Um den Code für die Controller der einzelnen Figuren übersichtlich zu halten, wurde auf eine serviceorientierte Architektur zurückgegriffen. Der Controller stellt die Schnittstelle nach außen hin dar und erzeugt verschiedene Services für die unterschiedlichen Funktionen der Figur. Etwa verfügt ein Imp über Services für das Verwalten seiner Animationen, seiner Sprites, seines aktuellen Berufs, seiner Sounds usw.
