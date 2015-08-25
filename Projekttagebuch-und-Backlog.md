@@ -26,10 +26,13 @@ Für die ersten beiden Reviews waren Meilensteine auf _GitHub_ angelegt und mit 
 * **Review 04  (am 03. Juli 2015)**: Ein umfangreicher war komplett spielbar und mit Grafiken und Animationen ausgestattet. Das umfasst Grafiken und Animationen für fünf Berufe eines Kobolds, Umgebungsgrafiken und Sounds. Zusätzlich waren Grafiken und Animationen für einen Drachen erstellt worden.
 * **Review 05 (am 17. August 2015)**: Ein umfangreicher war komplett spielbar und mit Grafiken und Animationen ausgestattet. Grafiken und Animationen für einen Troll, einen Drachen, einen König und eine Prinzessin waren fertig. Es lagen Stilsets für drei Umgebungen vor. Die meisten Sounds waren eingebunden. Zusätzlich war ein Hauptmenü angelegt worden. Für drei weitere Szenen war die Modellierung in Unity begonnen worden.
 
-# Aufgetretene Probleme
+## Aufgetretene Probleme
 
+Einige Schwierigkeiten wurden bereits an anderer Stelle geschildert, so etwa die schwierige Aufgabenverteilung. Sie werden deshalb in dieser Liste nicht nochmals aufgeführt.
 
-
+* **Gewählte 2D-Perspektive**: Wir haben uns für eine leicht von rechts oben angeschnittene Seitenansicht entschieden. Aus dieser ließ sich unserer Ansicht nach gestalterisch mehr herausholen, als aus einer reinen 2D-Seitenansicht. Jedoch haben wir den Aufwand unterschätzt, der dadurch letztlich entstanden ist, denn bei jeder Grafik und jeder Animation musste das Design einen leichten 3D-Eindruck vermitteln, obwohl wir mit 2D-Assets arbeiteten. Gerade bei Plattformen stellte sich dies als äußerst kompliziert heraus und verursachte großen Aufwand. Letzten Endes hat dadurch das Projekt eine ganz andere Richtung genommen, als wir zunächst im Sinn hatten: So stand stets die stimmungsvolle Welt und weniger das Erstellen von vielen Levels im Vordergrund.
+* **Kompositions-Ansatz**: Wir haben einen Entwicklungsansatz gewählt, der Figuren dadurch animiert, dass alle Komponenten als einzelne GameObjects modelliert werden. Dies erlaubt viele Freiräume, wird jedoch schnell kompliziert. Ein Kobold in Unity besteht aus mehr als 50 Objekten. Allein diese in die richtige Z-Ordnung zu bringen, verlangt viel Zeit. 
+* **Einarbeitung in Unity und C#**: Gerade zu Beginn der Entwicklung hatten die einzelnen Teammitglieder unterschiedlich viel Zeit, sich mit der Unity-Entwicklungsumgebung und der Programmiersprache C# auseinanderzusetzen. Das erschwerte die Zusammenarbeit enorm. Auch mussten viele Dinge ausprobiert und dann doch wieder verworfen werden, um zu soliden Lösungen zu finden. Die Scrum-Methodik sauber anzuwenden war dabei kaum möglich, da der produzierte Code und die Unity-Lösungen vielfach überarbeitet werden mussten.
 
 # Backlog
 
@@ -43,7 +46,7 @@ Für die ersten beiden Reviews waren Meilensteine auf _GitHub_ angelegt und mit 
 * **Hauptmenü, InGame-Menü, Pausenmenü**: Aufwendig gestaltete Menüs führen den Spieler durch das Spiel und sorgen dafür, dass er stets Übersicht und Kontrolle behält.
 * **König Krümelbart, Ritter, Troll, Drache, Prinzessin Koboldigunde**: _Imperator_ bevölkert seine Spielwelt mit Charakteren, die im Gedächtnis bleiben. Die einzelnen Gegnertypen verlangen dabei unterschiedliche Herangehensweisen und können meist auf mehrerlei Art mit den spielergesteuerten Kobolden interagieren. 
 
-# Nicht umgesetzte Vorhaben
+## Nicht umgesetzte Vorhaben
 
 * **Kampf gegen König Krümelbart**: Krümelbart ist der Bösewicht in Imperator. Deshalb war eine eigene Szene geplant, in der der Kampf gegen den König inszeniert werden sollte. Geplant war, dass dabei alle Berufe zum Einsatz kommen: Der König kann mit seinem Schwert angreifen und Mehlsäcke werfen: Ziel ist es, Kobolde so als Ziele für die Säcke positionieren, dass die Säcke in einen Ofen fallen. Dieser backt dann daraus einen Kuchen, den der Schwarzenegger-Kobold dem König zuwirft. Während er diesen verzehrt, ist er durch den Speerträger angreifbar.
 * **Mehr Level im Stilset von Koboldingen, dem Rotgebirge und Schloss Tortenguss**
