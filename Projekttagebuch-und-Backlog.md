@@ -1,15 +1,12 @@
 # Aufgabenverteilung
 
-_Imperator_ stellte im Kurs die kleinste Entwicklergruppe mit lediglich drei Mitgliedern.
+_Imperator_ stellte im Kurs die kleinste Entwicklergruppe mit lediglich drei Mitgliedern. Die Aufgabenverteilung brachte einige Herausforderungen mit sich und eine ausgeglichene Auslastung war schwierig zu erreichen. Alle Gruppenmitglieder waren jedoch stets mit viel Engagement bei der Sache und die folgende Übersicht kann nur einen groben Eindruck vermitteln. Dass manche Gruppenmitglieder an mehr Aufgabenbereichen beteiligt waren als andere lässt nicht auf mangelnde Absprache schließen, sondern ist dem enormen Umfangs des Projektes geschuldet.
 
-**David:**
-Programmierung, Asseterstellung, Animation, Text- & Leveldesign
+* Brem, David: Projektleitung, Präsentation und Dokumentation, Repository-Verwaltung, Programmierung, Asseterstellung, Figuren-Modellierung in Unity, Szenen-Modellierung in Unity, Animationen, Text-Design, Level-Design, Benutzeroberfläche
 
-**Tobias:**
-Asseterstellung, Userinterface
+* Tobias Goeltz: Repository-Verwaltung, Programmierung, Asseterstellung, Figuren-Modellierung in Unity, Szenen-Modellierung in Unity, Benutzeroberfläche
 
-**Jan:**
-Text- & Leveldesign, Sounddesign, Animation, Usertests
+* Jan Guegel: Präsentation und Dokumentation, Repository-Verwaltung, Animationen, Kommunikation mit dem Audiokurs, Text-Design, Level-Design, Nutzertests
 
 # Tasks und Priorisierung
 
