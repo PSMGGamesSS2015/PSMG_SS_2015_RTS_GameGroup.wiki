@@ -11,7 +11,7 @@ Die Levels bestehen aus **Start- und Zielpunkt** und einer Strecke zwischen dies
 
 Der Spieler muss den Imps die passenden Berufe zuweisen, damit diese die Hindernisse überwinden können. Zum Beispiel hilft ein Leiterträger dabei, Anstiege zu erklimmen oder ein Bombenleger sprengt Mauern aus dem Weg. Die Berufe lassen sich nochmals grob unterteilen: einige manipulieren die Umgebung, andere bekämpfen bzw. schützen vor gegnerischen Einheiten.
 
-Zentrale Ressource des Spielers ist dabei die Anzahl der zu vergebenen Berufe.
+**Zentrale Ressource** des Spielers ist dabei die Anzahl der zu vergebenen Berufe.
 
 ## Regelwerk
 
