@@ -36,4 +36,4 @@ Die Namensgebung der Spielwelt greift auf das Bäcker-Motiv zurück, das auch zu
 
 * **Level 3 - Schloss Tortenguss: Eingangsbereich:** Die Tore von _König Krümelbarts_ Festung sind zunächst verschlossen. Leutet der Spieler aber den Gong, dann wird die Hängebrücke heruntergelassen und die Kobolde können in den Burghof vordringen. Von dort müssen sie einen Weg ins Burginnere finden, treffen einen großen blauen Freund und einen Ritter, der niemanden vorbei lassen will.
 
-* **Level 4 - Schloss Tortenguss: Verlies:** Schließlich gelangt die Koboldschar in das Backstübchen von Schloss Tortenguss. Um sich ans Ende zu rätseln, müssen die Kobolde ihre eigenen Backkünste unter Beweis stellen, so manchem Gegner ordentlich einheizen und schließlich die Prinzessin den Fängen eines grausigen Untiers entreißen.
+* **Level 4 - Schloss Tortenguss: Verlies:** Schließlich gelangt die Koboldschar in das Backstübchen von _Schloss Tortenguss_. Um sich ans Ende zu rätseln, müssen die Kobolde ihre eigenen Backkünste unter Beweis stellen, so manchem Gegner ordentlich einheizen und schließlich die Prinzessin den Fängen eines grausigen Untiers entreißen.
