@@ -18,20 +18,18 @@ Wegen der kleinen Entwicklergruppe von nur drei Personen haben wir uns gegen per
 
 # Projektverlauf und Meilensteinbericht
 
-(TODO)
+Für die ersten beiden Reviews waren Meilensteine auf _GitHub_ angelegt und mit entsprechenden Issues befüllt worden. Jedoch sind bei der Konkretisierung vieler Issues Probleme aufgetreten und wegen der fehlenden Erfahrung mit Unity war der Zeitaufwand für manche Aufgaben nicht abschätzbar. Deshalb haben wir im weiteren Projektablauf ein anderes System verwendet und Meilensteile für bestimmte Themenbereiche wie etwa „Spielereinheiten“ oder „Spielwelt: Umgebung“ angelegt. Dadurch ließ sich gut nachverfolgen, auf welche Themenbereiche die meiste Arbeit entfällt. Ziele für die einzelnen Reviews haben wir uns natürlich trotzdem gesteckt und diese meist auch größtenteils erreicht. Der Projektstand zum Zeitpunkt der einzelnen Reviews ist im Folgenden kurz aufgelistet.
 
-Erste Sprintreview: Ein testbarer Prototyp soll Rückmeldung zum Spielkonzept bringen.
-
-Zweite Sprintreview am 22. Mai 2015: Es soll ein spielbares Level geben. Auch Feedback zum Grafikstil soll eingeholt werden.
-
-Drittes Sprintreview am 12. Juni 2015: Es soll das erste Level komplett spielbar sein, inkl. Animation und aller bis dahin verfügbaren Berufe.
-
-Viertes Sprintreview am 3. Juli 2015: Es sollen weitere Assets (Drachen und König) inkl. der Animationen eingefügt werden. Außerdem auch Erstellung und Einbindung von Level 2 und 3. Sowieso diverse Bugfixes
-
-Fünftes Sprintreview am 17. August 2015: Es sollen alle Level final implementiert sein inkl. aller Animationen und Sounds. Restliche Zeit nur noch für Debbugging und weitere Feinheiten.
+* **Review 01 (am 24. April 2015)**: Um das Spielprinzip testen zu können, wurde ein Prototyp mit Balsamiq erstellt. Darin waren Strichmännchen und Grafiken eines Schwerts, eines Schilds, einer Bombe und einer Leiter enthalten. Die Grafiken wurden vom Entwickler bewegt und die Tester konnten Anweisungen geben, was sie als nächstes tun würden.
+* **Review 02 (am 22. Mai 2015)**: Ein Testlevel war fertig ausgearbeitet und spielbar, jedoch fehlten die Animationen von Figuren und deren Interaktionen.
+* **Review 03 (am 12. Juni 2015)**: Ein Testlevel war komplett spielbar und mit Grafiken und Animationen ausgestattet. Konzepte für Bedienung und User-Interface, Gegnertypen, drei Level sowie ein Umgebungsstilset waren fertig ausgearbeitet.
+* **Review 04  (am 03. Juli 2015)**: Ein umfangreicher war komplett spielbar und mit Grafiken und Animationen ausgestattet. Das umfasst Grafiken und Animationen für fünf Berufe eines Kobolds, Umgebungsgrafiken und Sounds. Zusätzlich waren Grafiken und Animationen für einen Drachen erstellt worden.
+* **Review 05 (am 17. August 2015)**: Ein umfangreicher war komplett spielbar und mit Grafiken und Animationen ausgestattet. Grafiken und Animationen für einen Troll, einen Drachen, einen König und eine Prinzessin waren fertig. Es lagen Stilsets für drei Umgebungen vor. Die meisten Sounds waren eingebunden. Zusätzlich war ein Hauptmenü angelegt worden. Für drei weitere Szenen war die Modellierung in Unity begonnen worden.
 
 # Aufgetretene Probleme
-(noch zu erledigen)
+
+
+
 
 # Backlog
 
