@@ -1,4 +1,6 @@
-# Aufgabenverteilung
+# Projekttagebuch
+
+## Aufgabenverteilung
 
 _Imperator_ stellte im Kurs die kleinste Entwicklergruppe mit lediglich drei Mitgliedern. Die Aufgabenverteilung brachte einige Herausforderungen mit sich und eine ausgeglichene Auslastung war schwierig zu erreichen. Alle Gruppenmitglieder waren jedoch stets mit viel Engagement bei der Sache und die folgende Übersicht kann nur einen groben Eindruck vermitteln. Dass manche Gruppenmitglieder an mehr Aufgabenbereichen beteiligt waren als andere lässt nicht auf mangelnde Absprache schließen, sondern ist dem enormen Umfangs des Projektes geschuldet.
 
@@ -8,7 +10,7 @@ _Imperator_ stellte im Kurs die kleinste Entwicklergruppe mit lediglich drei Mit
 
 * **Jan Guegel**: Präsentation und Dokumentation, Repository-Verwaltung, Animationen, Kommunikation mit dem Audiokurs, Text-Design, Level-Design, Nutzertests
 
-# Tasks und Priorisierung
+## Tasks und Priorisierung
 
 Unser Hauptaugenmerk lag auf der Gestaltung einer stimmungsvollen Erzählwelt, die gut mit den Spielmechaniken ineinandergreift. Dementsprechend entfiel die meiste Arbeit auf die Entwicklung von Figuren und Umgebungen. Vor allem in Design und Umsetzung der Rätsel in den einzelnen Spielabschnitten wurde viel Zeit investiert. Dies umfasst die Asseterstellung, die Modellierung und Animation von Szenen und Objekten in Unity sowie die Implementierung entsprechender Mechaniken im Code. 
 
@@ -16,7 +18,7 @@ Wegen des damit verbundenen Aufwands wurde bei der Benutzeroberfläche auf ein s
 
 Wegen der kleinen Entwicklergruppe von nur drei Personen haben wir uns gegen persistente Datenspeicherung und ein Einstellungsmenü entschieden. Auch unterschiedliche Spielmodi wurden nicht umgesetzt und bei der Erstellung von Spielabschnitten haben wir auf Qualität statt auf Quantität gesetzt - waren zu Projektbeginn (utopische) 10-15 Abschnitte geplant, so sind letztlich vier herausgekommen.
 
-# Projektverlauf und Meilensteinbericht
+## Projektverlauf und Meilensteinbericht
 
 Für die ersten beiden Reviews waren Meilensteine auf _GitHub_ angelegt und mit entsprechenden Issues befüllt worden. Jedoch sind bei der Konkretisierung vieler Issues Probleme aufgetreten und wegen der fehlenden Erfahrung mit Unity war der Zeitaufwand für manche Aufgaben nicht abschätzbar. Deshalb haben wir im weiteren Projektablauf ein anderes System verwendet und Meilensteile für bestimmte Themenbereiche wie etwa „Spielereinheiten“ oder „Spielwelt: Umgebung“ angelegt. Dadurch ließ sich gut nachverfolgen, auf welche Themenbereiche die meiste Arbeit entfällt. Ziele für die einzelnen Reviews haben wir uns natürlich trotzdem gesteckt und diese meist auch größtenteils erreicht. Der Projektstand zum Zeitpunkt der einzelnen Reviews ist im Folgenden kurz aufgelistet.
 
