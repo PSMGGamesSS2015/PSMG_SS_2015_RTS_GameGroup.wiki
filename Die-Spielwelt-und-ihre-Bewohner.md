@@ -30,9 +30,9 @@ Weitere Figuren:
 
 Die Namensgebung der Spielwelt greift auf das Bäcker-Motiv zurück, das auch zur Strukturierung der Haupthandlung dient. Daher kommen Namen wie "Schloss Tortenguss", "Kirschenspitzberge" oder "Zimtwald".
 
-* **Level 1 - Koboldingen:**
+* **Level 1 - Koboldingen:** Hier lernt der Spieler die grundlegenden Spielmechaniken kennen. Zu Beginn kann nur der Beruf Feigling (=Schildträger) an die Kobolde vergeben werden. Mit diesem lassen sich bereits erste Rätsel lösen und schließlich Leitern einsammeln. Mit diesen kann der Spieler Abgründe überqueren und von einer Ebene zur nächsthöheren gelangen. Auf diese Art und Weise findet er schließlich Bomben und Speere, mit deren Hilfe er ans Levelende gelangen und sich dem dort befindlichen Troll stellen kann.
 
-* **Level 2 - Kirschenspitzberge:**
+* **Level 2 - Kirschenspitzberge:** Mittlerweile ist es Nacht geworden. Deshalb muss die Umgebung mit Fackeln ausgeleuchtet werden. Mit diesen können etwa die im Level verteilten Laternen angezündet werden. Außerdem kann der Spieler an einer Stelle den Kobold-Schwarzenegger ausbilden, der die anderen Kobolde über Hindernisse werfen kann. Im weiteren Levelverlauf sind noch ein Rätsel und eine Geschicklichkeitspassage enthalten. So will ein Flammkuchen gelöscht werden und der Spieler muss Abgründe auf dem Rücken von Brummwespen überqueren.
 
 * **Level 3 - Schloss Tortenguss: Eingangsbereich:**
 
