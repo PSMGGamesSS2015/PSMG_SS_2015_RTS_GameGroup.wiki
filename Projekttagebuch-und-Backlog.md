@@ -6,7 +6,7 @@ _Imperator_ stellte im Kurs die kleinste Entwicklergruppe mit lediglich drei Mit
 
 * **Brem, David**: Projektleitung, Präsentation und Dokumentation, Repository-Verwaltung, Programmierung, Asseterstellung, Figuren-Modellierung in Unity, Szenen-Modellierung in Unity, Animationen, Text-Design, Level-Design, Benutzeroberfläche
 
-* **Tobias Goeltz**: Repository-Verwaltung, Programmierung, Asseterstellung, Figuren-Modellierung in Unity, Szenen-Modellierung in Unity, Benutzeroberfläche
+* **Tobias Goelz**: Repository-Verwaltung, Programmierung, Asseterstellung, Figuren-Modellierung in Unity, Szenen-Modellierung in Unity, Benutzeroberfläche
 
 * **Jan Guegel**: Präsentation und Dokumentation, Repository-Verwaltung, Animationen, Kommunikation mit dem Audiokurs, Text-Design, Level-Design, Nutzertests
 
